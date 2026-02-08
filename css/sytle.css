@@ -1,0 +1,117 @@
+/* 1. Reset Global y Tipografía */
+:root {
+    /* Paleta de Colores proporcionada */
+    --bg-main: #F4F7F2;      /* Crema/Verde suave */
+    --brand-green: #5D8A5B;  /* Verde Primario */
+    --brand-dark: #3A5A40;   /* Verde Oscuro (Títulos) */
+    --input-border: #A3B18A; /* Verde Oliva claro */
+    --card-white: #FFFFFF;
+    /* Estados */
+    --brand-hover: #4a6e49;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--brand-dark);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Unificando el botón de registro */
+.btn-registrar {
+    background-color: var(--brand-green);
+    color: white;
+    padding: 0.75rem 1rem;
+    border: none;
+    border-radius: 0.75rem; /* Elige uno: o redondo (50px) o suave (0.75rem) */
+    font-weight: 600;
+    width: 100%;
+    display: block;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+}
+
+.btn-registrar:hover {
+    background-color: var(--brand-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(93, 138, 91, 0.3);
+}
+
+.btn-registrar:active {
+    transform: translateY(0);
+}
+
+/* --- Títulos y Textos --- */
+.brand-title {
+    color: var(--brand-dark);
+    font-weight: 700;
+}
+
+.custom-label {
+    color: var(--brand-dark);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+/* --- La Card --- */
+.card.shadow-custom {
+    background-color: var(--card-white);
+    border-radius: 1.25rem;
+    box-shadow: 0 10px 30px rgba(58, 90, 64, 0.08); /* Sombra sutil con el verde oscuro */
+}
+
+/* --- Inputs Personalizados --- */
+.custom-input {
+    border: 1.5px solid var(--input-border);
+    border-radius: 0.75rem;
+    padding: 0.6rem 1rem;
+    transition: all 0.2s ease-in-out;
+}
+
+.custom-input:focus {
+    border-color: var(--brand-green);
+    box-shadow: 0 0 0 0.25rem rgba(93, 138, 91, 0.15);
+    outline: none;
+}
+
+/* --- Botón de Registro (El corazón del formulario) --- */
+.btn-registrar {
+    background-color: var(--brand-green);
+    border: none;
+    color: white;
+    padding: 0.75rem;
+    border-radius: 0.75rem;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-registrar:hover {
+    background-color: var(--brand-hover);
+    color: white;
+    transform: translateY(-2px); /* Efecto de levante */
+}
+
+.btn-registrar:active {
+    transform: translateY(0);
+}
+
+/*Ajuste para el Input de Contraseña (Icono)*/
+
+/* --- Enlaces --- */
+.link-match {
+    color: var(--brand-green);
+    text-decoration: none;
+}
+
+.link-match:hover {
+    color: var(--brand-dark);
+    text-decoration: underline;
+}
+
+.input-group-text.custom-input {
+    border-left: none; /* Quitamos el borde que choca con el input */
+    color: var(--brand-green);
+}
+
+.custom-input.border-end-0 {
+    border-right: none;
+}
